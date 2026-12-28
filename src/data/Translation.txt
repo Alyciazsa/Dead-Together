@@ -1,0 +1,554 @@
+﻿# Dead Together by AlyciaX: every text of the mod, in Thai.
+#
+# How to make it speak your language:
+# 1. Copy this file and leave the copy in this folder. Its name has to begin with "Translation", for example "Translation French.txt".
+#    You can also change this file itself.
+# 2. Write your language behind "Language". The game has: English, French, German, Italian, Spanish, Portuguese, Russian,
+#    Japanese, Korean, Chinese simplified, Chinese traditional and Thai. The file is used when the game is set to it.
+#    For a language that the game doesn't have, write its name all the same: the file is then always used.
+# 3. Every line is "English : translation". Change only the right side.
+#    {0}, {1} and {2} stand for names, places, numbers or keys. Keep them, and put them where your language wants them.
+#    \n begins a new line.
+# 4. A line that you delete, or leave empty on the right side, stays English.
+# 5. Save it as UTF-8. The mod reads a changed file again when you open the settings with F10.
+#    Lines with a mistake are left out. MelonLoader\Latest.log says which ones and why.
+
+Language : Thai
+
+
+# Names and the co-op menu
+Player 2 : ผู้เล่น 2
+Host : โฮสต์
+player 2 : ผู้เล่น 2
+the host : โฮสต์
+your friend : เพื่อนของคุณ
+Somebody : ใครบางคน
+Co-op : Co-op
+Join : เข้าร่วม
+Back : กลับ
+Find a game : ค้นหาเกม
+Invite friend : ชวนเพื่อน
+Host loads one of your saves and keeps a place open for player 2. : กด "โฮสต์" เพื่อโหลดเซฟของคุณและเปิดที่ว่างให้ผู้เล่น 2
+Join connects to the host's PC. : กด "เข้าร่วม" เพื่อเชื่อมต่อไปที่เครื่องของโฮสต์
+You stopped joining. : คุณยกเลิกการเข้าร่วม
+This is still the host's game. : ตอนนี้ยังอยู่ในเกมของโฮสต์
+Go to the main menu and load your own to host. : กลับเมนูหลักแล้วโหลดเกมของตัวเองก่อนเป็นโฮสต์
+This is still the host's game, it isn't saved here. : นี่ยังเป็นเกมของโฮสต์ จะไม่ถูกเซฟในเครื่องนี้
+Go to the main menu to play your own. : กลับเมนูหลักเพื่อเล่นเกมของตัวเอง
+One moment, the host's game is still being closed. : รอสักครู่ กำลังปิดเกมของโฮสต์
+Steam is not connected. : ยังไม่ได้เชื่อมต่อ Steam
+Pick your friend in Steam's window. : เลือกเพื่อนในหน้าต่างของ Steam
+Then pick Host and load your save. : จากนั้นเลือกเป็นโฮสต์แล้วโหลดเซฟของคุณ
+Your friend waits until you are in the shelter. : เพื่อนจะรอจนกว่าคุณจะเข้าที่หลบภัย
+Steam's overlay is off, so its invite window can't open. : Steam Overlay ปิดอยู่ จึงเปิดหน้าต่างชวนเพื่อนไม่ได้
+Friends can still pick you in Co-op, Join. : เพื่อนยังเลือกคุณได้ที่ Co-op แล้วเข้าร่วม
+Turn shared-screen co-op off first. : ปิด Co-op แบบจอเดียวกันก่อน
+You have no save yet. : คุณยังไม่มีเซฟ
+Start a new game first. : เริ่มเกมใหม่ก่อน
+Pick a friend who is hosting, or type the host's IP address. : เลือกเพื่อนที่เป็นโฮสต์ หรือพิมพ์ที่อยู่ IP ของโฮสต์
+Friends on Steam who are hosting show up here. : เพื่อนใน Steam ที่เป็นโฮสต์จะแสดงที่นี่
+Or type the host's IP address, for example 192.168.1.20. : หรือพิมพ์ที่อยู่ IP ของโฮสต์ เช่น 192.168.1.20
+Ctrl+V pastes it. : กด Ctrl+V เพื่อวาง
+The port is a number from 1 to 65535. : พอร์ตต้องเป็นเลข 1 ถึง 65535
+That is not a full IP address. : ที่อยู่ IP ไม่ครบ
+It looks like 192.168.1.20. : ต้องเป็นแบบ 192.168.1.20
+port {0} : พอร์ต {0}
+
+# The server list
+Room name : ชื่อห้อง
+Host (Steam) : โฮสต์ (Steam)
+Characters : ตัวละคร
+Days : วัน
+Ping : Ping
+Country : ประเทศ
+Room type : ประเภทห้อง
+Room name, Steam name, or a 4 digit passcode : ชื่อห้อง ชื่อ Steam หรือรหัสลับ 4 หลัก
+Join room : เข้าห้อง
+Refresh : รีเฟรช
+Search : ค้นหา
+Password : รหัสผ่าน
+Passcode : รหัสลับ
+Open : เปิดสาธารณะ
+Private : ส่วนตัว
+Looking for games. : กำลังค้นหาเกม
+Pick a room to join. : เลือกห้องที่จะเข้าร่วม
+A game is only in the list while its host is in the shelter. : เกมจะอยู่ในรายการเฉพาะตอนที่โฮสต์อยู่ในที่หลบภัย
+No room fits your search. : ไม่มีห้องที่ตรงกับการค้นหา
+No room with these digits right now. : ตอนนี้ไม่มีห้องที่ใช้รหัสนี้
+No open games right now. : ตอนนี้ยังไม่มีเกมที่เปิดอยู่
+Hosts can only be found while they are in the shelter. : จะเจอโฮสต์ได้เฉพาะตอนที่โฮสต์อยู่ในที่หลบภัย
+The list looks again by itself. : รายการจะค้นหาใหม่เอง
+Type the 4 digits of this room. : พิมพ์รหัส 4 หลักของห้องนี้
+Hide locked : ซ่อนห้องที่ล็อก
+Ping under {0} : Ping ต่ำกว่า {0}
+All countries : ทุกประเทศ
+1 game : 1 เกม
+{0} games : {0} เกม
+Your last : ห้องล่าสุด
+{0}'s shelter : ที่หลบภัยของ {0}
+This room needs 4 digits. : ห้องนี้ต้องใช้รหัส 4 หลัก
+Too many wrong tries. : ใส่ผิดหลายครั้งเกินไป
+Wait {0} seconds. : รอ {0} วินาที
+The host is on a trip now. : ตอนนี้โฮสต์ออกไปหาของอยู่
+Look again later: the game is in the list while the host is in the shelter. : ลองดูใหม่ทีหลัง เกมจะอยู่ในรายการตอนที่โฮสต์อยู่ในที่หลบภัย
+The 4 digits are wrong. : รหัส 4 หลักไม่ถูกต้อง
+
+# Opening your game to others
+{0} wants to join your game. : {0} ขอเข้าร่วมเกมของคุณ
+Let them in? : ให้เข้ามาไหม?
+{0} is not there any more. : {0} ไม่อยู่แล้ว
+Player 2 connected. : ผู้เล่น 2 เชื่อมต่อแล้ว
+You are on a trip. : คุณกำลังออกไปหาของ
+Nobody can find or join your game until you are back in the shelter. : จะไม่มีใครหาหรือเข้าเกมของคุณได้จนกว่าคุณจะกลับถึงที่หลบภัย
+You are home. : คุณกลับถึงที่หลบภัยแล้ว
+Your game is in the list again. : เกมของคุณกลับมาอยู่ในรายการแล้ว
+Your game is in the list now. : เกมของคุณอยู่ในรายการแล้ว
+You are asked before anybody comes in. : จะถามคุณก่อนที่ใครจะเข้ามา
+Your game can be found with your passcode now. : ค้นหาเกมของคุณด้วยรหัสลับได้แล้ว
+The digits are in the pause menu. : ดูรหัสได้ในเมนูหยุดเกม
+Your game is in the list now, with a lock. : เกมของคุณอยู่ในรายการแล้วแบบล็อกไว้
+Your game is private again. : เกมของคุณเป็นส่วนตัวแล้ว
+Only friends can join. : เข้าร่วมได้เฉพาะเพื่อน
+Open your game : เปิดเกมของคุณ
+Players can only find and join your game while you are in the shelter. : ผู้เล่นอื่นหาและเข้าเกมของคุณได้เฉพาะตอนที่คุณอยู่ในที่หลบภัย
+In the list for everybody. : ทุกคนเห็นในรายการ
+You are asked before somebody comes in. : จะถามคุณก่อนที่ใครจะเข้ามา
+Hidden. : ซ่อนไว้
+Whoever types your 4 digits into the search finds it and comes right in. : ใครพิมพ์รหัส 4 หลักของคุณในช่องค้นหาจะเจอและเข้ามาได้เลย
+In the list with a lock. : อยู่ในรายการแบบล็อกไว้
+Whoever types your 4 digits comes right in. : ใครพิมพ์รหัส 4 หลักของคุณจะเข้ามาได้เลย
+The name of your shelter : ชื่อที่หลบภัยของคุณ
+4 digits : รหัส 4 หลัก
+New digits : สุ่มรหัสใหม่
+Other digits : เปลี่ยนรหัส
+Friends you invite still come in without a question. : เพื่อนที่คุณชวนยังเข้ามาได้โดยไม่ต้องถาม
+Open the game : เปิดเกม
+Cancel : ยกเลิก
+Open to public : เปิดสาธารณะ
+Make private : ทำเป็นส่วนตัว
+Make private ({0}) : ทำเป็นส่วนตัว ({0})
+
+# Joining
+Steam can't open your game for friends right now. : ตอนนี้ Steam เปิดเกมของคุณให้เพื่อนไม่ได้
+Joining by IP still works. : ยังเข้าร่วมด้วย IP ได้
+The connection through Steam broke off. : การเชื่อมต่อผ่าน Steam หลุด
+The other player left. : ผู้เล่นอีกคนออกไปแล้ว
+The host closed the game. : โฮสต์ปิดเกมแล้ว
+To join {0}, leave this co-op game and go to the main menu. : ถ้าจะเข้าร่วมกับ {0} ให้ออกจากเกม Co-op นี้แล้วไปที่เมนูหลัก
+To join {0}, go to the main menu. : ถ้าจะเข้าร่วมกับ {0} ให้ไปที่เมนูหลัก
+That game is not open any more. : เกมนั้นไม่ได้เปิดแล้ว
+Only Steam friends of the host can join. : เข้าร่วมได้เฉพาะเพื่อนใน Steam ของโฮสต์
+That game already has two players. : เกมนั้นมีผู้เล่นครบสองคนแล้ว
+Steam could not join that game (reason {0}). : Steam เข้าร่วมเกมนั้นไม่ได้ (สาเหตุ {0})
+That friend is not hosting co-op. : เพื่อนคนนั้นไม่ได้เป็นโฮสต์ Co-op
+The host has another version of the co-op mod. : โฮสต์ใช้ม็อด Co-op คนละเวอร์ชัน
+
+# The line at the top of the screen
+Online co-op: {0} : Co-op ออนไลน์: {0}
+joining {0} : กำลังเข้าร่วมกับ {0}
+playing : กำลังเล่น
+scavenging : กำลังออกหาของ
+connecting to {0} : กำลังเชื่อมต่อกับ {0}
+connected, waiting for the host : เชื่อมต่อแล้ว กำลังรอโฮสต์
+waiting for player 2 : กำลังรอผู้เล่น 2
+waiting for the host to load their save : กำลังรอโฮสต์โหลดเซฟ
+waiting for the host to get home : กำลังรอโฮสต์กลับที่หลบภัย
+waiting until the host is in the shelter : กำลังรอโฮสต์กลับมาที่ที่หลบภัย
+the host is asked if you may come in : กำลังถามโฮสต์ว่าให้คุณเข้าได้ไหม
+player 2 waits until you are back in the shelter : ผู้เล่น 2 รอจนกว่าคุณจะกลับที่หลบภัย
+player 2 is loading : ผู้เล่น 2 กำลังโหลด
+loading the host's trip : กำลังโหลดแผนที่ของโฮสต์
+loading the host's shelter : กำลังโหลดที่หลบภัยของโฮสต์
+the host left the shelter. The next world loads by itself : โฮสต์ออกจากที่หลบภัยแล้ว ที่ต่อไปจะโหลดเอง
+back to the last checkpoint : กลับไปที่จุดเช็กพอยต์ล่าสุด
+watching {0} : กำลังดู {0}
+waiting for {0}, {1} s. Hold {2} to {3} : กำลังรอ {0} อีก {1} วิ กด {2} ค้างเพื่อ{3}
+player 2 to load the trip : ผู้เล่น 2 โหลดแผนที่
+go without player 2 : ไปโดยไม่มีผู้เล่น 2
+go alone : ไปคนเดียว
+playing. Player 2 has not picked a map and would only watch the trip : กำลังเล่น ผู้เล่น 2 ยังไม่ได้เลือกแผนที่และจะได้แค่ดู
+playing. Player 2 sends {0} survivors : กำลังเล่น ผู้เล่น 2 ส่งผู้รอดชีวิตไป {0} คน
+playing. Player 2 goes with you : กำลังเล่น ผู้เล่น 2 ไปกับคุณ
+playing. Player 2 picked a map : กำลังเล่น ผู้เล่น 2 เลือกแผนที่แล้ว
+playing. Player 2 picked another map : กำลังเล่น ผู้เล่น 2 เลือกแผนที่อื่น
+Port {0} can't be used: {1} : ใช้พอร์ต {0} ไม่ได้: {1}
+Player 2 can join now: {0}, or through Steam: pause the game and pick Invite friend : ผู้เล่น 2 เข้าร่วมได้แล้ว: {0} หรือผ่าน Steam: หยุดเกมแล้วเลือก ชวนเพื่อน
+Player 2 can join now: {0} : ผู้เล่น 2 เข้าร่วมได้แล้ว: {0}
+No host address yet. : ยังไม่มีที่อยู่ของโฮสต์
+Pick Co-op, then Join in the main menu. : เลือก Co-op แล้วเลือกเข้าร่วมในเมนูหลัก
+Go to the main menu first, then join. : ไปที่เมนูหลักก่อนแล้วค่อยเข้าร่วม
+Player 2 left. : ผู้เล่น 2 ออกไปแล้ว
+Player 2 was turned away: {0} : ผู้เล่น 2 เข้าไม่ได้: {0}
+Player 2 is watching. : ผู้เล่น 2 กำลังดูอยู่
+Their survivor is free for you. : คุณใช้ผู้รอดชีวิตของเขาได้
+Could not reach the host: {0} : ติดต่อโฮสต์ไม่ได้: {0}
+Online co-op stopped: {0} : Co-op ออนไลน์หยุดแล้ว: {0}
+The host said no: {0} : โฮสต์ไม่อนุญาต: {0}
+not right now. : ตอนนี้ยังไม่ได้
+Online co-op stopped. : หยุด Co-op ออนไลน์แล้ว
+You left online co-op. : คุณออกจาก Co-op ออนไลน์แล้ว
+The host stopped online co-op. : โฮสต์หยุด Co-op ออนไลน์แล้ว
+Their PC sent something unexpected: {0} : เครื่องของอีกฝ่ายส่งข้อมูลที่ไม่รู้จัก: {0}
+The game changed. : เกมมีการอัปเดต
+Online co-op is off until this mod is updated. : Co-op ออนไลน์จะปิดไว้จนกว่าม็อดจะอัปเดต
+This is not the co-op mod. : นี่ไม่ใช่ม็อด Co-op
+Only the host can do that. : เฉพาะโฮสต์ที่ทำได้
+You are in the host's shelter. : คุณอยู่ในที่หลบภัยของโฮสต์
+Player 2 is in the shelter. : ผู้เล่น 2 อยู่ในที่หลบภัยแล้ว
+Finish packing first. : จัดของให้เสร็จก่อน
+
+# Choosing a survivor
+Choose your character: {0} shows the next one, {1} plays the one you see. : เลือกตัวละคร: {0} ดูคนถัดไป, {1} เล่นเป็นคนที่เห็น
+the key for the next survivor : ปุ่มเปลี่ยนผู้รอดชีวิต
+You are playing this survivor. : คุณกำลังเล่นเป็นคนนี้
+That survivor is busy now. : ผู้รอดชีวิตคนนั้นไม่ว่าง
+That survivor is busy, so you are back on your last one. : ผู้รอดชีวิตคนนั้นไม่ว่าง คุณจึงกลับไปเล่นคนเดิม
+Pick another one. : เลือกคนอื่น
+No survivor is free right now. : ตอนนี้ไม่มีผู้รอดชีวิตที่ว่าง
+You watch the host until one is. : คุณจะดูโฮสต์ไปก่อนจนกว่าจะมีคนว่าง
+No free survivor right now. : ตอนนี้ไม่มีผู้รอดชีวิตที่ว่าง
+No other free survivor. : ไม่มีผู้รอดชีวิตคนอื่นที่ว่าง
+This survivor is sleeping. : ผู้รอดชีวิตคนนี้หลับอยู่
+Watching the host. : กำลังดูโฮสต์
+Watching player 2. : กำลังดูผู้เล่น 2
+Free survivor {0} of {1}. : ผู้รอดชีวิตที่ว่าง {0} จาก {1}
+Player 2 sent their survivor to bed and is watching. : ผู้เล่น 2 ส่งผู้รอดชีวิตไปนอนแล้วและกำลังดูอยู่
+That survivor can't be woken now. : ตอนนี้ปลุกผู้รอดชีวิตคนนั้นไม่ได้
+Ask the host. : ถามโฮสต์ดู
+Your survivor is awake. : ผู้รอดชีวิตของคุณตื่นแล้ว
+You are playing. : คุณกำลังเล่นอยู่
+No free bed right now. : ตอนนี้ไม่มีเตียงว่าง
+Your survivor went to bed. : ผู้รอดชีวิตของคุณไปนอนแล้ว
+Spectate : เป็นผู้ชม
+You are watching. {0} shows the free survivors, {1} plays the one you see. : คุณกำลังดูอยู่ {0} เลื่อนดูผู้รอดชีวิตที่ว่าง {1} เล่นคนที่เห็นอยู่
+You are watching. : คุณกำลังดูอยู่
+You are watching now. : ตอนนี้คุณกำลังดูอยู่
+Pick another one with the switch keys. : เลือกคนอื่นด้วยปุ่มเปลี่ยนตัว
+You are only watching. : คุณกำลังดูอยู่เท่านั้น
+You can only use items on your own survivor. : คุณใช้ไอเทมได้กับผู้รอดชีวิตของคุณเท่านั้น
+That is player 2's survivor. : นั่นคือผู้รอดชีวิตของผู้เล่น 2
+Player 2 sends that survivor. : ผู้เล่น 2 ส่งผู้รอดชีวิตคนนั้นไป
+Player 2 goes scavenging too, so there is no place for another survivor. : ผู้เล่น 2 ไปหาของด้วย จึงไม่มีที่ให้คนอื่นแล้ว
+
+# The map table
+Player 2 can't go to {0} from this shelter. : ผู้เล่น 2 ไป {0} จากที่หลบภัยนี้ไม่ได้
+Player 2 wants to go too, but you already send everyone the map table allows. : ผู้เล่น 2 อยากไปด้วย แต่คุณส่งคนไปครบตามที่โต๊ะแผนที่ให้แล้ว
+Player 2: {0} stays home. : ผู้เล่น 2: {0} อยู่ที่หลบภัย
+Player 2 goes with you to {0}. : ผู้เล่น 2 ไป {0} กับคุณ
+Player 2 sends {0} to {1}. : ผู้เล่น 2 ส่ง {0} ไป {1}
+Pick the same map to go together. : เลือกแผนที่เดียวกันเพื่อไปด้วยกัน
+{0} already goes there for you. : {0} ไปที่นั่นให้คุณอยู่แล้ว
+The host already sends everyone the map table allows. : โฮสต์ส่งคนไปครบตามที่โต๊ะแผนที่ให้แล้ว
+You can only send your own survivor. : คุณส่งได้เฉพาะผู้รอดชีวิตของคุณ
+The host has not picked a map yet. : โฮสต์ยังไม่ได้เลือกแผนที่
+The host goes to {0}. : โฮสต์ไป {0}
+{0} goes to {1} together with the host. : {0} ไป {1} กับโฮสต์
+{0} goes to {1}. : {0} ไป {1}
+{0} stays home. : {0} อยู่ที่หลบภัย
+Switch to another survivor to send one more. : เปลี่ยนไปเล่นคนอื่นเพื่อส่งไปเพิ่มอีกคน
+Pick the same map at the map table to go along. : เลือกแผนที่เดียวกันที่โต๊ะแผนที่เพื่อไปด้วยกัน
+
+# Ready for the next phase
+Waiting for the host. : กำลังรอโฮสต์
+Waiting for the host's next day. : กำลังรอวันถัดไปของโฮสต์
+You are ready. : คุณพร้อมแล้ว
+Hold it again to take that back. : กดค้างอีกครั้งเพื่อยกเลิก
+You are not ready any more. : คุณยกเลิกพร้อมแล้ว
+Player 2 is not ready yet. : ผู้เล่น 2 ยังไม่พร้อม
+They have to hold the button for the next phase (R) too. : ผู้เล่น 2 ต้องกดปุ่มไปช่วงถัดไป (R) ค้างด้วย
+Player 2 is still loading. : ผู้เล่น 2 ยังโหลดอยู่
+Player 2 is ready. : ผู้เล่น 2 พร้อมแล้ว
+Player 2 is not ready any more. : ผู้เล่น 2 ยกเลิกพร้อมแล้ว
+Ready? : พร้อมไหม?
+Ready, waiting for the host : พร้อมแล้ว กำลังรอโฮสต์
+{0} (player 2 is ready) : {0} (ผู้เล่น 2 พร้อมแล้ว)
+Waiting for player 2 to be ready : กำลังรอผู้เล่น 2 กดพร้อม
+
+# On a trip
+Player 2 is on another map: {0}. : ผู้เล่น 2 อยู่แผนที่อื่น: {0}
+The host is on another map: {0}. : โฮสต์อยู่แผนที่อื่น: {0}
+Player 2 is watching this trip. : ผู้เล่น 2 กำลังดูการออกหาของครั้งนี้
+Player 2 is here with you. : ผู้เล่น 2 อยู่ที่นี่กับคุณ
+You are scavenging with the host. : คุณกำลังออกหาของกับโฮสต์
+Send home: this survivor brings the bag home, then you play your next survivor ({0} left). : ส่งกลับ: คนนี้นำของกลับที่หลบภัย แล้วคุณเล่นคนถัดไป (เหลือ {0} คน)
+Send home: this survivor brings the bag home and you watch {0}. : ส่งกลับ: คนนี้นำของกลับที่หลบภัย แล้วคุณดู {0} เล่น
+Leave this location? : ออกจากที่นี่ไหม?
+Send home : ส่งกลับ
+Join them : ไปหาอีกคน
+Stay : อยู่ต่อ
+Stay: keep playing here with {0}. : อยู่ต่อ: เล่นที่นี่ต่อกับ {0}
+Join them: go to {0}'s map with this survivor and play on together. : ไปหาอีกคน: พาคนนี้ไปแผนที่ของ {0} แล้วเล่นต่อด้วยกัน
+Your survivor goes home. : ผู้รอดชีวิตของคุณกลับที่หลบภัย
+Your next survivor is on the way. : ผู้รอดชีวิตคนถัดไปของคุณกำลังมา
+Now watching player 2. : ตอนนี้กำลังดูผู้เล่น 2
+Now watching the host. : ตอนนี้กำลังดูโฮสต์
+Player 2's survivor went home. : ผู้รอดชีวิตของผู้เล่น 2 กลับที่หลบภัยแล้ว
+The host's survivor went home. : ผู้รอดชีวิตของโฮสต์กลับที่หลบภัยแล้ว
+They are not out any more. : เขาไม่ได้อยู่ข้างนอกแล้ว
+Going to the other player's map. : กำลังไปแผนที่ของผู้เล่นอีกคน
+You are still on your map. : คุณยังอยู่ในแผนที่ของคุณ
+Walk out again to go home. : เดินออกอีกครั้งเพื่อกลับ
+Player 2 came to your map. : ผู้เล่น 2 มาที่แผนที่ของคุณแล้ว
+The host came to your map. : โฮสต์มาที่แผนที่ของคุณแล้ว
+You have no survivor who can go back in. : คุณไม่มีผู้รอดชีวิตที่กลับเข้าไปได้
+{0} ({1} of {2}) : {0} ({1} จาก {2})
+The other player is still loading this map. : ผู้เล่นอีกคนยังโหลดแผนที่นี้อยู่
+Wait a moment. : รอสักครู่
+The host goes scavenging and you go to your own map. : โฮสต์ออกไปหาของ ส่วนคุณไปแผนที่ของคุณเอง
+The host goes scavenging. : โฮสต์ออกไปหาของ
+Loading the trip. : กำลังโหลดแผนที่
+Player 2 did not pick a map and watches this trip. : ผู้เล่น 2 ไม่ได้เลือกแผนที่ จึงดูการออกหาของครั้งนี้
+You go without player 2. : คุณไปโดยไม่มีผู้เล่น 2
+Player 2 did not load in time. : ผู้เล่น 2 โหลดไม่ทัน
+You go alone. : คุณไปคนเดียว
+Waiting for player 2 to load the trip. : กำลังรอผู้เล่น 2 โหลดแผนที่
+Hold: go without player 2 : กดค้าง: ไปโดยไม่มีผู้เล่น 2
+Go back in as {0} : กลับเข้าไปเป็น {0}
+Wake up and play {0} : ปลุกแล้วเล่นเป็น {0}
+Play {0} : เล่นเป็น {0}
+
+# Death and the last checkpoint
+Paused: {0} has the menu open. : หยุดชั่วคราว: {0} เปิดเมนูอยู่
+You died : คุณตายแล้ว
+Player 2 died : ผู้เล่น 2 ตายแล้ว
+Player 2 died on their map : ผู้เล่น 2 ตายในแผนที่ของเขา
+Continue: {0} : เล่นต่อ: {0}
+Restart: both of you go back to the last checkpoint. : เริ่มใหม่: ทั้งคู่กลับไปที่จุดเช็กพอยต์ล่าสุด
+Continue : เล่นต่อ
+Restart : เริ่มใหม่
+you play your next survivor. : คุณเล่นผู้รอดชีวิตคนถัดไป
+go back to the shelter without them. : กลับที่หลบภัยโดยไม่มีคนนั้น
+player 2 plays on and can loot your body. : ผู้เล่น 2 เล่นต่อและเก็บของจากศพของคุณได้
+player 2 plays on. : ผู้เล่น 2 เล่นต่อ
+You watch until they are done. : คุณดูไปจนกว่าจะจบ
+player 2 plays their next survivor. : ผู้เล่น 2 เล่นผู้รอดชีวิตคนถัดไป
+you play on and can loot the body. : คุณเล่นต่อและเก็บของจากศพได้
+Player 2 watches until you are done. : ผู้เล่น 2 ดูไปจนกว่าคุณจะเล่นจบ
+you play on. : คุณเล่นต่อ
+Player 2 watches you until you are done. : ผู้เล่น 2 ดูคุณไปจนกว่าคุณจะเล่นจบ
+you go on without {0}. : คุณเล่นต่อโดยไม่มี {0}
+The host chose to continue. : โฮสต์เลือกเล่นต่อ
+The host is choosing: continue, or restart from the last checkpoint. : โฮสต์กำลังเลือก: เล่นต่อ หรือเริ่มใหม่จากจุดเช็กพอยต์ล่าสุด
+You can loot the body. : คุณเก็บของจากศพได้
+You watch until the trip is over. : คุณดูไปจนกว่าการออกหาของจะจบ
+Player 2's survivor died : ผู้รอดชีวิตของผู้เล่น 2 ตายแล้ว
+The host's survivor died : ผู้รอดชีวิตของโฮสต์ตายแล้ว
+Player 2's survivor died. : ผู้รอดชีวิตของผู้เล่น 2 ตายแล้ว
+The host's survivor died. : ผู้รอดชีวิตของโฮสต์ตายแล้ว
+{0} on another map. : {0} ในแผนที่อื่น
+Your survivor died. : ผู้รอดชีวิตของคุณตายแล้ว
+
+# Events and voting
+{0} decides this. : {0} เป็นคนตัดสินใจเรื่องนี้
+{0} doesn't get this event. : {0} ไม่เห็นเหตุการณ์นี้
+You decide. : คุณเป็นคนตัดสินใจ
+{0} decides. : {0} เป็นคนตัดสินใจ
+Waiting for {0} to get to this event. : กำลังรอ {0} มาถึงเหตุการณ์นี้
+You agree. : คุณตกลง
+Taken in {0} : เลือกใน {0}
+Vote: you both have to pick the same. : โหวต: ทั้งคู่ต้องเลือกเหมือนกัน
+{0} picked. : {0} เลือกแล้ว
+Pick the same, or something else. : เลือกเหมือนกันหรือเลือกอย่างอื่น
+Waiting for {0} to pick. : กำลังรอ {0} เลือก
+You don't agree yet. : ยังเลือกไม่ตรงกัน
+Both have to pick the same. : ทั้งคู่ต้องเลือกเหมือนกัน
+{0} is only watching. : {0} กำลังดูอยู่เท่านั้น
+This is about {0}. : เรื่องนี้เกี่ยวกับ {0}
+
+# Help, skills and loot
+{0} helped you up. : {0} ช่วยพยุงคุณขึ้น
+{0} is down. : {0} ล้มแล้ว!
+Stand next to them and hold {0} to help. : ไปยืนข้างๆ แล้วกด {0} ค้างไว้เพื่อช่วย
+{0} doesn't need it now. : ตอนนี้ {0} ยังไม่จำเป็นต้องใช้
+You were attacked, the trade is off. : คุณถูกโจมตี การแลกเปลี่ยนถูกยกเลิก
+That skill point is spent already. : ใช้แต้มความสามารถนั้นไปแล้ว
+You can only choose skills for the survivor you play. : เลือกความสามารถได้เฉพาะผู้รอดชีวิตที่คุณเล่น
+Your survivor had to leave the shelter. : ผู้รอดชีวิตของคุณต้องออกจากที่หลบภัย
+The other player took that first. : ผู้เล่นอีกคนหยิบไปก่อนแล้ว
+The other player was faster. : ผู้เล่นอีกคนเร็วกว่า
+{0} found a new survivor for the shelter. : {0} พบผู้รอดชีวิตคนใหม่ให้ที่หลบภัย
+{0} is talking to them. : {0} กำลังคุยกับคนนั้นอยู่
+Only {0} can search here, it belongs to the quest. : ค้นตรงนี้ได้แค่ {0} เพราะเป็นของในภารกิจ
+{0} is talking to somebody. : {0} กำลังคุยกับใครบางคนอยู่
+{0} talks and chooses, you are watching. : {0} เป็นคนคุยและเลือกคำตอบ คุณดูอยู่ข้าง ๆ
+Danger! You play again. : อันตราย! คุณกลับมาคุมตัวละครแล้ว
+This is the story of {0}. {1} comes along, you are watching. : นี่คือเรื่องราวของ {0} ส่วน {1} จะเดินตามไปเอง คุณดูอยู่ข้าง ๆ
+Different mods: {0} : ม็อดไม่ตรงกัน: {0}
+
+# Trading
+The other player is not here. : ผู้เล่นอีกคนไม่ได้อยู่ที่นี่
+You are too far away to trade. : อยู่ไกลเกินไป แลกเปลี่ยนไม่ได้
+No trading while a zombie holds one of you. : แลกเปลี่ยนไม่ได้ตอนที่ซอมบี้จับใครอยู่
+No trading while one of you is down. : แลกเปลี่ยนไม่ได้ตอนที่มีคนล้มอยู่
+Trading works on a trip. : แลกเปลี่ยนได้ตอนออกหาของ
+At home you share the storage. : ในที่หลบภัยใช้ที่เก็บของร่วมกันอยู่แล้ว
+You asked {0} to trade. : คุณขอแลกเปลี่ยนกับ {0}
+The trade could not be opened. : เปิดการแลกเปลี่ยนไม่ได้
+You left the trade. : คุณออกจากการแลกเปลี่ยน
+The trade was stopped. : การแลกเปลี่ยนถูกยกเลิก
+{0} wants to trade. : {0} อยากแลกเปลี่ยน
+Hold {0} to open the trade. : กด {0} ค้างเพื่อเปิดการแลกเปลี่ยน
+{0} ended the trade. : {0} จบการแลกเปลี่ยน
+Everybody keeps their own items. : ทุกคนเก็บของของตัวเองไว้
+Trade done. : แลกเปลี่ยนสำเร็จ
+You agreed already. : คุณตกลงไปแล้ว
+Take that back first. : ยกเลิกก่อน
+{0}'s backpack : กระเป๋าเป้ของ {0}
+You give : คุณให้
+{0} gives : {0} ให้
+Take back : ยกเลิก
+Agree : ตกลง
+Waiting for {0}. : กำลังรอ {0}
+{0} agrees. : {0} ตกลงแล้ว
+Only {0} can pick what they give. : เฉพาะ {0} ที่เลือกของที่จะให้ได้
+Say: : พูด:
+
+# The settings popup (F10)
+Player 2 is with you. : ผู้เล่น 2 อยู่กับคุณ
+Private: friends and {0} : ส่วนตัว: เพื่อน และ {0}
+Open: in the list of games : เปิดสาธารณะ: อยู่ในรายการเกม
+Hidden: found with the passcode {0} : ซ่อนไว้: หาเจอด้วยรหัสลับ {0}
+In the list, with a password {0} : อยู่ในรายการ ใช้รหัสผ่าน {0}
+You are player 2. : คุณคือผู้เล่น 2
+The numbers of the host count. : ใช้ค่าของโฮสต์
+Host a saved game, join a friend or find a game. : เป็นโฮสต์จากเซฟ เข้าร่วมกับเพื่อน หรือค้นหาเกม
+Another player can join you here in the shelter. : ผู้เล่นอีกคนเข้าร่วมกับคุณที่ที่หลบภัยนี้ได้
+Hosting starts in the shelter. : เริ่มเป็นโฮสต์ได้ในที่หลบภัย
+The number of the host counts for both. : ใช้ค่าของโฮสต์กับทั้งคู่
+Your game : เกมของคุณ
+Play together : เล่นด้วยกัน
+Start or stop playing online with a second player. : เริ่มหรือหยุดเล่นออนไลน์กับผู้เล่นอีกคน
+Stop hosting : เลิกเป็นโฮสต์
+Leave : ออก
+Co-op menu : เมนู Co-op
+Host this game : เป็นโฮสต์เกมนี้
+Zombies when two play : ซอมบี้เมื่อเล่นสองคน
+How many zombies are on a trip that both of you go on. : จำนวนซอมบี้ตอนที่ทั้งคู่ออกหาของด้วยกัน
+Friendly fire : ยิงโดนเพื่อน
+On: bullets and bombs hurt the other player too. : เปิด: กระสุนและระเบิดทำร้ายผู้เล่นอีกคนด้วย
+Knives and clubs never do. : มีดและไม้ไม่มีวันโดน
+The setting of the host counts for both. : ใช้การตั้งค่าของโฮสต์กับทั้งคู่
+Temporary health : พลังชีวิตชั่วคราว
+How many times the full health you have while you lie on the ground. : ตอนล้มอยู่มีพลังชีวิตเป็นกี่เท่าของพลังชีวิตเต็ม
+How long the key has to be held next to the other one. : ต้องกดปุ่มค้างข้างๆ อีกคนนานแค่ไหน
+On a trip you slowly heal by yourself. : ระหว่างออกหาของ คุณจะค่อยๆ ฟื้นพลังชีวิตเอง
+Chat : แชต
+Hide the chat box by itself : ซ่อนกล่องแชตเอง
+Off: the box stays on the screen. All messages are there again when you open the chat. : ปิด: กล่องแชตจะอยู่บนจอตลอด เปิดแชตเมื่อไรก็อ่านข้อความเก่าได้ทั้งหมด
+Seconds a message is shown : แสดงข้อความกี่วินาที
+In the box and in the bubble above the survivor. Only for this PC. : ทั้งในกล่องแชตและบอลลูนเหนือหัวผู้รอดชีวิต มีผลเฉพาะเครื่องนี้
+Mouse wheel: older messages : หมุนล้อเมาส์: ดูข้อความเก่า
+Keys of this PC : ปุ่มของเครื่องนี้
+Trade : แลกเปลี่ยน
+Hold it next to the other player to trade. : กดค้างข้างๆ ผู้เล่นอีกคนเพื่อแลกเปลี่ยน
+Hold it next to the other player when they are down. : กดค้างข้างๆ ผู้เล่นอีกคนที่ล้มอยู่
+Write to the other player : พิมพ์คุยกับผู้เล่นอีกคน
+Opens the line to type in. : เปิดช่องพิมพ์ข้อความ
+Enter sends it. : กด Enter เพื่อส่ง
+Play the survivor you see : เล่นเป็นคนที่เห็น
+While you watch: takes the survivor on the screen. : ตอนดูอยู่: เลือกผู้รอดชีวิตบนหน้าจอ
+Mods : ม็อด
+
+# More buttons
+Join {0} : เข้าร่วมกับ {0}
+Connect : เชื่อมต่อ
+Connecting : กำลังเชื่อมต่อ
+Port {0} : พอร์ต {0}
+Looking : กำลังค้นหา
+Stop : หยุด
+Shelter : ที่หลบภัย
+
+# Countries in the server list. A country that is not here is shown in English
+Thailand : ไทย
+Laos : ลาว
+Cambodia : กัมพูชา
+Vietnam : เวียดนาม
+Malaysia : มาเลเซีย
+Singapore : สิงคโปร์
+Indonesia : อินโดนีเซีย
+Philippines : ฟิลิปปินส์
+China : จีน
+Hong Kong SAR : ฮ่องกง
+Taiwan : ไต้หวัน
+Japan : ญี่ปุ่น
+Korea : เกาหลีใต้
+South Korea : เกาหลีใต้
+India : อินเดีย
+Australia : ออสเตรเลีย
+New Zealand : นิวซีแลนด์
+United States : สหรัฐอเมริกา
+Canada : แคนาดา
+Mexico : เม็กซิโก
+Brazil : บราซิล
+Argentina : อาร์เจนตินา
+Chile : ชิลี
+United Kingdom : สหราชอาณาจักร
+Ireland : ไอร์แลนด์
+France : ฝรั่งเศส
+Germany : เยอรมนี
+Netherlands : เนเธอร์แลนด์
+Belgium : เบลเยียม
+Switzerland : สวิตเซอร์แลนด์
+Austria : ออสเตรีย
+Spain : สเปน
+Portugal : โปรตุเกส
+Italy : อิตาลี
+Greece : กรีซ
+Poland : โปแลนด์
+Denmark : เดนมาร์ก
+Norway : นอร์เวย์
+Sweden : สวีเดน
+Finland : ฟินแลนด์
+Russia : รัสเซีย
+Ukraine : ยูเครน
+Turkey : ตุรกี
+Türkiye : ตุรกี
+South Africa : แอฟริกาใต้
+
+# The settings popup (F10) and what both mods show
+Settings : การตั้งค่า
+Coop : Co-op
+Companion : เพื่อนร่วมทาง
+F10 or Esc: close : F10 หรือ Esc: ปิด
+Default values : ค่าเริ่มต้น
+Close : ปิด
+On : เปิด
+Off : ปิด
+Yes : ใช่
+No : ไม่
+All : ทั้งหมด
+Press a key : กดปุ่มใหม่
+Press the new key. Esc keeps the old one. : กดปุ่มใหม่ที่ต้องการ หรือกด Esc เพื่อใช้ปุ่มเดิม
+{0} is already used for: {1} : ปุ่ม {0} ใช้อยู่แล้วกับ: {1}
+The game uses {0} too ({1}). : เกมก็ใช้ปุ่ม {0} อยู่เหมือนกัน ({1})
+{0} can't use it now. : ตอนนี้ {0} ใช้ไม่ได้
+{0} has no use for it now. : ตอนนี้ {0} ยังไม่จำเป็นต้องใช้
+{0} has full health. : {0} พลังชีวิตเต็มแล้ว
+{0} is healing already. : {0} กำลังฟื้นตัวอยู่แล้ว
+{0} is not hungry. : {0} ยังไม่หิว
+You have no healing kit. : คุณไม่มีชุดปฐมพยาบาล
+Keys : ปุ่มกด
+Healing on a trip : การรักษาตัวระหว่างออกหาของ
+When somebody goes down : เมื่อมีคนล้ม
+Lost per second : ลดลงต่อวินาที
+How fast the temporary health runs out. : พลังชีวิตชั่วคราวลดลงเร็วแค่ไหน
+Seconds to help up : เวลาพยุงขึ้น (วินาที)
+How long it takes to help somebody up. : ใช้เวลานานแค่ไหนในการพยุงคนที่ล้มให้ลุกขึ้น
+Health after help, least : พลังชีวิตหลังลุก ต่ำสุด
+Who gets up again has at least this much of the full health. : คนที่ลุกขึ้นมาจะมีพลังชีวิตอย่างน้อยเท่านี้ของพลังชีวิตเต็ม
+Health after help, most : พลังชีวิตหลังลุก สูงสุด
+Who gets up again has at most this much of the full health. : คนที่ลุกขึ้นมาจะมีพลังชีวิตไม่เกินเท่านี้ของพลังชีวิตเต็ม
+Seconds to use an item : เวลาใช้ไอเทม (วินาที)
+How long the key has to be held to use medicine or food. : ต้องกดปุ่มค้างนานแค่ไหนเพื่อใช้ยาหรืออาหาร
+Health from the best food : พลังชีวิตจากอาหารที่ดีที่สุด
+Food heals 1 health per second. Less filling food gives less. : อาหารฟื้นพลังชีวิต 1 หน่วยต่อวินาที อาหารที่อิ่มน้อยก็ฟื้นได้น้อย
+Slow healing: seconds for 1 health : ฟื้นช้าๆ: วินาทีต่อ 1 พลังชีวิต
+Slow healing: health for 1 hunger : ฟื้นช้าๆ: พลังชีวิตต่อ 1 ความหิว
+How much slow healing one point of the hunger bar pays for. : แถบความหิว 1 ช่อง แลกกับการฟื้นพลังชีวิตได้เท่าไร
+Slow healing stops at hunger : หยุดฟื้นเมื่อความหิวเหลือ
+Below this nobody heals by themselves, so you don't come home starving. : ต่ำกว่านี้จะไม่ฟื้นเอง จะได้ไม่กลับบ้านแบบอดอยาก
+Help up : พยุงขึ้น
+Use medicine or food : ใช้ยาหรืออาหาร
+Hold it to use what is in the third box. : กดค้างเพื่อใช้ของในช่องที่สาม
+Food heals 1 health per second. : อาหารฟื้นพลังชีวิต 1 หน่วยต่อวินาที
+Less filling food gives less. : อาหารที่อิ่มน้อยก็ฟื้นได้น้อย
