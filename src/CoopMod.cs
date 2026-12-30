@@ -19,7 +19,7 @@ using DrsInputManager = Il2CppDRS.Input.InputManager;
 using ReadOnlySurvivors = Il2CppSystem.Collections.Generic.IReadOnlyList<Il2CppDRS.Game.Survivor.Survivor>;
 using SurvivorList = Il2CppSystem.Collections.Generic.List<Il2CppDRS.Game.Survivor.Survivor>;
 
-[assembly: MelonInfo(typeof(ITDCoop.CoopMod), "Dead Together", "2.0.1", "AlyciaX")]
+[assembly: MelonInfo(typeof(ITDCoop.CoopMod), "Dead Together", "2.0.2", "AlyciaX")]
 [assembly: MelonGame("PikPok", "IntoTheDeadOurDarkestDays")]
 [assembly: HarmonyDontPatchAll]
 

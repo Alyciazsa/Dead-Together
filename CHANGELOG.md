@@ -2,6 +2,14 @@
 
 Dates are Thailand time. "Protocol" is the number both PCs compare when joining.
 
+## 2.0.2 (protocol 40)
+
+Plays together with 2.0.1 and 2.0.0. The fix needs 2.0.2 on both PCs.
+
+**Fixed**
+- Garden, rain collector and distillery in your shelter: when work started there, player 2 still saw it as only planned for one more phase. Now both of you see at once that it has started.
+- With some other mods, player 2 could get an error in the log while a map was loading.
+
 ## 2.0.1 (protocol 40)
 
 Plays together with 2.0.0.

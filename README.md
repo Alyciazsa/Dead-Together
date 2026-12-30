@@ -7,7 +7,7 @@ survivor, on the same map or on two different ones.
 
 | | |
 |---|---|
-| Version | 2.0.1 ([changelog](CHANGELOG.md)) |
+| Version | 2.0.2 ([changelog](CHANGELOG.md)) |
 | Game version | 0.20.1 |
 | Download | [Nexus Mods](https://www.nexusmods.com/intothedeadourdarkestdays/mods/71) |
 | Mod loader | MelonLoader 0.7.5 with the .NET 6 Desktop Runtime x64 |
@@ -74,7 +74,7 @@ survivor, on the same map or on two different ones.
 
 1. Install the [.NET 6 Desktop Runtime x64](https://dotnet.microsoft.com/download/dotnet/6.0) and [MelonLoader 0.7.5](https://github.com/LavaGang/MelonLoader/releases/tag/v0.7.5). Start the game once and close it.
 2. Put `ITDCoop.dll` into the `Mods` folder of the game.
-3. **Both PCs need the same version of the mod and of the game.** 2.0.1 can play with 2.0.0.
+3. **Both PCs need the same version of the mod and of the game.** 2.0.2 can play with 2.0.1 and 2.0.0.
 
 ## Keys
 

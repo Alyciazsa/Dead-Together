@@ -96,6 +96,7 @@ namespace ITDCoop.Net
         Heal = 89,      // both: world id, offer or answer, item: medicine or food for the other survivor
         Steps = 97,     // from the PC that plays a quest's survivor: world id, which quest, 1 done 2 failed, then how far each step is
         Talker = 99,    // somebody of the map can be talked to or not: world id, who, 1 or 0, which conversation
+        Grows = 103,    // host -> guest, at home: world id, then what grows or brews: station, slot, recipe, exchange
         Prices = 102,   // host -> guest: what one of the game's traders asks and pays: trader, how many asked, then item and price each
         Counted = 101,  // for achievements: 1 and the name of one that was unlocked, or 2, which long-term count, what was added to it
         PlanStep = 100, // a step of an escape plan went on: world id, plan, which step, from, to, 1 done 2 failed

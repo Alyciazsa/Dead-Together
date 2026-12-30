@@ -420,7 +420,7 @@ namespace ITDCoop
         static void SendJobs()
         {
             if (Time.realtimeSinceStartup < nextJobs) return;
-            nextJobs = Time.realtimeSinceStartup + 0.3f;
+            nextJobs = Time.realtimeSinceStartup + 0.3f; TellGrows();
             var b = System.Linq.Enumerable.ToArray(System.Linq.Enumerable.SelectMany(CurrentJobs(), x => x));
             if (sentJobs != null && b.AsSpan().SequenceEqual(sentJobs)) return;
             sentJobs = b;
@@ -792,7 +792,7 @@ namespace ITDCoop
             remoteEdges = myEdges = 0;
             awayAt = menuSeenAt = nextBed = 0f; epilogue = false; epilogueCycle = -1;
             asleep.Clear(); bedOf.Clear();
-            stations = null; hostJobs = null; sentJobs = null; jobsNew = false;
+            stations = null; hostJobs = null; sentJobs = null; growsSent = null; jobsNew = false;
             nextJobs = nextStations = 0f;
             looking = lookTo = default;
             lookNow = false;
@@ -896,7 +896,7 @@ namespace ITDCoop
 
             worldId++;
             ResetReady();
-            sentJobs = null; stations = null;
+            sentJobs = null; growsSent = null; stations = null;
             guestPicks.Clear(); sentPlans = sentPlaces = null;
             sentCycle = game.m_gameCycleManager.m_cycleModel.CyclesPassed;
             link.Send(Msg.WorldBegin, WorldReceiver.Begin(worldId, Bytes(guestSurvivor), world));
@@ -1040,7 +1040,7 @@ namespace ITDCoop
                 if (watching && TakePressed()) TakeSurvivor();
                 else if (lookNow) LookAt(lookTo);
                 lookNow = false;
-                ApplyJobs(); ApplyPlaces(); ApplyStock(); AskAgain();
+                ApplyJobs(); ApplyPlaces(); ApplyStock(); ApplyGrows(); AskAgain();
             }
             else if (worldLive)
             {
@@ -1391,6 +1391,7 @@ namespace ITDCoop
                 case Msg.Sleep: BedAnswer(b); break;
                 case Msg.Wake: WakeAnswer(b); break;
                 case Msg.Jobs: ReadJobs(b); break;
+                case Msg.Grows: HearGrows(b); break;
                 case Msg.Plans: ReadPlans(b); break;
                 case Msg.Places: ReadPlaces(b); break;
                 case Msg.Stock: HearStock(b); break;

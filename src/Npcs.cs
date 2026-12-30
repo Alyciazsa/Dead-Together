@@ -122,6 +122,7 @@ namespace ITDCoop
                 gone.Remove(key);
                 if (npcs.TryGetValue(key, out var old) && old.Root.Pointer == root.Pointer) continue;
                 if (!m.m_aiManager.m_characterRootToAiInputProviders.TryGetValue(root, out var input) || input?.m_aiInputRef == null) { npcCount = -1; continue; } // still appearing
+                if (root.m_stateMachine == null) { npcCount = -1; continue; }
                 m.m_aiManager.m_characterRootToAiEntity.TryGetValue(root, out var ai);
                 if (!m.m_npcStatuses.TryGetValue(root, out var status) || status == null) { npcCount = -1; continue; }
                 npcs[key] = new Npc { Id = key, Full = id, Root = root, Inputs = input.m_aiInputRef, Motor = root.m_stateMachine.m_motorControls, Ai = ai?.TryCast<ThreatAiEntity>(), Status = status };

@@ -123,6 +123,7 @@ namespace ITDCoop
         static bool MayChange(object whom, object[] with)
         {
             if (!trip || leads) return true;
+            if (game?.m_nonPlayableCharacterManager?.m_npcIdToCharacterRoots == null) return true; // the map is still loading: nobody is there yet
             if (IsSomebody(whom)) return false;
             foreach (var x in with) if (IsSomebody(x)) return false;
             return true;
